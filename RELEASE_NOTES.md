@@ -1,5 +1,19 @@
 # TDPD Release Notes
 
+## 0.15.0 — 2026-12-08
+
+Decision reasons and contextual rejection/revisit conditions, acknowledged
+current-revision handoffs, source-versioned knowledge freshness, scoped memory
+reuse and project-specific adapter capability evidence. Existing roles now use
+explicit disproof/evidence/unchecked-area questions. All seven adapters, installer
+audit, templates and the optional knowledge-evidence checker carry the contract.
+
+No new method step or background service. Native-client behavior and human UAT
+remain separate from structural validation. See [migration](MIGRATION_0.15.md),
+[Knowledge Continuity](core/KNOWLEDGE_CONTINUITY.md) and
+[release evidence](review/0.15/VALIDATION.md).
+
+
 ## 0.14.0 — 2026-11-15
 
 Release tag: `v0.14.0`. Base: v0.13.0 (`2f5c87c`). See [Changelog](CHANGELOG.md).

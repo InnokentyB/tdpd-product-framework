@@ -20,5 +20,5 @@ print('PASS: synthetic standalone journal example')
 
 package = json.loads((root / 'package.json').read_text())
 plugin = json.loads((root / 'adapters/codex/.codex-plugin/plugin.json').read_text())
-assert package['version'] == plugin['version'] == '0.14.0'
+assert package['version'] == plugin['version'] == '0.15.0'
 print('PASS: framework/plugin version alignment')

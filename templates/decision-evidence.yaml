@@ -39,3 +39,10 @@ sufficiency:
   verdict: NOT_REVIEWED # NOT_REVIEWED | PASS | CONSTRAINED | BLOCKED
 affectedArtifacts: []
 supersedes: null
+
+# 0.15 decision continuity; alternatives name option, rejection reason and evidence.
+why: null
+revisitTrigger: null
+requirements: []
+scenarios: []
+approvedVersion: null

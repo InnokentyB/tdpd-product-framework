@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "synthetic": true,
+  "task": "EXAMPLE-001",
+  "revision": "synthetic-candidate-2",
+  "baseline": "CB-example-2",
+  "requirements": [
+    "RULE-001"
+  ],
+  "scenarios": [
+    "SCN-001"
+  ],
+  "decisions": [
+    {
+      "id": "ADR-001",
+      "status": "accepted",
+      "requirements": [
+        "RULE-001"
+      ],
+      "scenarios": [
+        "SCN-001"
+      ],
+      "why": "A synthetic proxy limits idle WebSocket connections.",
+      "alternatives": [
+        {
+          "option": "WebSockets",
+          "rejectedBecause": "The example proxy closes idle connections."
+        }
+      ],
+      "revisit": "If proxy idle-connection support changes, remeasure the scenario.",
+      "approvedBy": "SYNTHETIC human",
+      "approvedAt": "2026-12-08T17:00:00Z",
+      "evidence": [
+        "synthetic://proxy-measurement"
+      ]
+    }
+  ],
+  "handoffs": [
+    {
+      "id": "HANDOFF-001",
+      "producer": "example producer",
+      "consumer": "example consumer",
+      "revision": "synthetic-candidate-2",
+      "acknowledgedRevision": "synthetic-candidate-2",
+      "baseline": "CB-example-2",
+      "acknowledgedBaseline": "CB-example-2",
+      "status": "accepted",
+      "acknowledgedAt": "2026-12-08T17:00:00Z",
+      "openBlockingFindings": [],
+      "missingRequiredEvidence": [],
+      "artifacts": [
+        "ADR-001",
+        "SCN-001"
+      ],
+      "entryEvidence": [
+        "synthetic://red"
+      ],
+      "nextPermittedAction": "Implement only the approved synthetic scenario."
+    }
+  ],
+  "claims": [
+    {
+      "id": "K-001",
+      "revision": "synthetic-candidate-2",
+      "statement": "The example proxy closes idle connections.",
+      "required": true,
+      "requirements": [
+        "RULE-001"
+      ],
+      "scenarios": [
+        "SCN-001"
+      ],
+      "owner": "example owner",
+      "checkedAt": "2026-12-08T17:00:00Z",
+      "reviewTrigger": "Proxy version/configuration changes.",
+      "status": "current",
+      "result": "confirmed",
+      "sources": [
+        {
+          "locator": "synthetic://proxy-config",
+          "version": "sha256:example-v2",
+          "checkedVersion": "sha256:example-v2"
+        }
+      ],
+      "evidence": [
+        "synthetic://proxy-test"
+      ]
+    }
+  ],
+  "memoryReview": {
+    "scope": "example project ADR and REG store",
+    "query": "idle connection and reconnect failures",
+    "searchedAt": "2026-12-08T17:00:00Z",
+    "searchStatus": "success",
+    "records": [
+      {
+        "id": "REG-001",
+        "disposition": "applied",
+        "rationale": "Exercise reconnect persistence.",
+        "artifacts": [
+          "SCN-001"
+        ],
+        "promotedToSharedRule": true,
+        "approvedBy": "SYNTHETIC human",
+        "approvedAt": "2026-12-08T17:00:00Z",
+        "scope": "example project only",
+        "version": "example-rule-v1",
+        "reviewCondition": "On proxy change.",
+        "evidence": [
+          "synthetic://lesson"
+        ]
+      }
+    ]
+  },
+  "adapters": [
+    {
+      "id": "ADAPTER-001",
+      "client": "synthetic-client",
+      "clientVersion": "example-v1",
+      "configVersion": "example-config-v2",
+      "capabilities": [
+        {
+          "name": "context activation",
+          "mechanism": "explicit synthetic invocation",
+          "required": true,
+          "status": "observed",
+          "revision": "synthetic-candidate-2",
+          "observedAt": "2026-12-08T17:00:00Z",
+          "expected": "Acknowledge CB-example-2",
+          "actual": "Acknowledged CB-example-2",
+          "evidence": [
+            "synthetic://receipt"
+          ]
+        }
+      ]
+    }
+  ]
+}

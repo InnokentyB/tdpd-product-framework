@@ -9,6 +9,11 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const adaptersRoot = join(root, "adapters");
 
 const sharedFiles = [
+  ".tdpd/core/KNOWLEDGE_CONTINUITY.md",
+  ".tdpd/templates/knowledge-review.md",
+  ".tdpd/templates/adapter-capabilities.md",
+  ".tdpd/templates/knowledge-evidence.json",
+  ".tdpd/bin/check-knowledge-evidence.js",
   ".tdpd/core/FRAMEWORK.md",
   ".tdpd/core/LAYER_CONTRACTS.md",
   ".tdpd/core/QUICKSTART.md",

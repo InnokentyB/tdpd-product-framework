@@ -4,9 +4,19 @@ A platform-independent product framework with four connected but independently a
 
 **Test-Driven Product Development (TDPD) is an original method by Innokenty Bodrov.** User scenarios become executable end-to-end tests before production implementation. A delivery is complete only after those tests pass and a responsible human accepts the result through UAT.
 
-**Version 0.14.0.** Pin `v0.14.0` once the release tag is published.
+**Version 0.15.0.** Use the immutable `v0.15.0` release tag.
 See [Changelog](CHANGELOG.md), [Release Notes](RELEASE_NOTES.md) and
 [0.14 migration](MIGRATION_0.14.md).
+
+## 0.15 release scope
+
+[Knowledge Continuity](core/KNOWLEDGE_CONTINUITY.md) preserves decision
+Why/Rejected/Revisit, acknowledged current-candidate handoffs, source-versioned
+claims, scoped regression-memory reuse and observed adapter capabilities.
+All seven instruction adapters reference the contract. The installer distributes
+the templates and optional read-only `check-knowledge-evidence.js`; its result
+is declared structural consistency, never runtime enforcement or human UAT.
+See [0.15 migration](MIGRATION_0.15.md) for opt-in adoption and rollback.
 
 ## 0.14 release scope
 The 0.14 release adds an [independent test coverage audit](core/TEST_COVERAGE_AUDIT.md) at Red and Green and [promotion hypotheses](core/PROMOTION.md) from Opportunity through GTM and Outcome. The CLI audit checks installed files and run-state structure. Project reviewers and project CI own delivery decisions and evidence.
@@ -50,10 +60,10 @@ a job exists; there is no app health endpoint or long-running stack to activate.
 
 ### Install the tagged release
 
-Once `v0.14.0` is published, install that immutable GitHub tag:
+Install the immutable GitHub release tag:
 
 ```bash
-npx --yes --package=github:InnokentyB/tdpd-product-framework#v0.14.0 tdpd init --adapter codex --target .
+npx --yes --package=github:InnokentyB/tdpd-product-framework#v0.15.0 tdpd init --adapter codex --target .
 ```
 
 Replace `codex` with `claude-code`, `cline`, `cursor`, `windsurf`, `github-copilot`, or `universal`. Use `--force` only for a reviewed upgrade of framework-managed files.

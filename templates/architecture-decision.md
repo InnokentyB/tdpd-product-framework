@@ -18,3 +18,14 @@
 - **Autonomy Contract (`AUT-###`) and execution boundary:**
 - **Execution Readiness evidence required before implementation (`ER-###`):**
 - **Human approval and date:**
+
+## Decision continuity (0.15)
+- **Linked requirements and observable scenarios:**
+- **Why this option (evidence and source versions):**
+- **Rejected options and reason for each:**
+- **Revisit trigger (new evidence / changed constraints):**
+- **Status / accepted version / supersedes:**
+- **Affected artifacts and earliest gate if changed:**
+
+A rejected option is contextual, not a permanent ban. Preserve accepted history;
+a changed decision requires a successor and human approval.

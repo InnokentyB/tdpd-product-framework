@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "synthetic": false,
+  "task": null,
+  "revision": null,
+  "baseline": null,
+  "requirements": [],
+  "scenarios": [],
+  "decisions": [],
+  "handoffs": [],
+  "claims": [],
+  "memoryReview": {
+    "scope": null,
+    "query": null,
+    "searchedAt": null,
+    "searchStatus": "not_run",
+    "records": [],
+    "emptyRationale": null
+  },
+  "adapters": []
+}

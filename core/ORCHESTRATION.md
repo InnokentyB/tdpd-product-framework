@@ -51,3 +51,10 @@ Execution state never overrides TDPD gates. A passed work unit can contribute ev
 ## Prior art
 
 The separation of single-owner coordination, isolated work, durable handoffs, dependency-aware release, validated gates, and recovery is informed by the Apache-2.0 licensed Orchestrated Coding specification by NovickLabs LTD: https://github.com/vnovick/orchestrated-coding
+
+## Knowledge continuity
+Apply [KNOWLEDGE_CONTINUITY.md](KNOWLEDGE_CONTINUITY.md). Before dispatch or
+resumption, preserve Why/Rejected/Revisit, review relevant REG/ADR records, verify
+required adapter capabilities and obtain the consumer's current-candidate receipt.
+A sender's completed work is not downstream acceptance. Do not silently resume
+dependent work from a stale or unacknowledged handoff.

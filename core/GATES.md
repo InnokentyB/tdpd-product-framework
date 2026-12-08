@@ -111,3 +111,13 @@ Every material rule maps to a scenario or explicit manual check. Every test maps
 Delivery adds `requirement → decision → action(JRN) → change/revision → check → result`;
 link CTRL/NEG/CRV, current findings and handoff/UAT state. No link alone proves
 artifact authenticity, absence of a bypass or completeness of capture.
+
+## Knowledge continuity profile — 0.15
+
+Apply [KNOWLEDGE_CONTINUITY.md](KNOWLEDGE_CONTINUITY.md) proportionately within
+existing gates. Context requires a scoped memory review, current required claims
+and CTX activation. Input requires material Why/Rejected/Revisit decisions with
+human approval and observed required adapter capabilities. Dependent delegated
+work requires the consumer's current revision/baseline receipt with no blocking
+findings or missing required evidence. Green rechecks affected knowledge against
+the candidate. Optional structural checks never authenticate evidence or pass UAT.
