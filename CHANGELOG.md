@@ -3,6 +3,29 @@
 TDPD / Test-Driven Product Development is an original method by Innokenty Bodrov.
 Detailed historical notes are in [RELEASE_NOTES.md](RELEASE_NOTES.md).
 
+## 0.15.0 — 2026-12-08
+
+### Added
+- Knowledge Continuity within existing Context/Input/Green gates: decision
+  Why/Rejected/Revisit with human approval and contextual rejection history.
+- Consumer receipts tied to candidate revision/baseline, entry evidence,
+  blocking findings, missing evidence and next permitted action.
+- Source-versioned knowledge review, change triggers and scoped memory
+  retrieval/dispositions; shared rules require explicit human approval.
+- Project-specific adapter capability matrix separating observed behavior from
+  instruction-only, unsupported and unverified capabilities.
+- Proportionate professional-review questions using existing roles.
+- Installed dependency-free read-only knowledge-evidence checker, synthetic
+  example, negative contract cases and seven-adapter installation/audit checks.
+
+### Compatibility and limits
+- Additive templates and shared audit files; run-state schemaVersion 1 is unchanged.
+- Opt-in project upgrades only. No hooks, services, wiki, raw-session export,
+  client-runtime certification, automatic rule promotion or production changes.
+- Structural checks do not prove source truth, complete retrieval, actual
+  enforcement, reviewer identity, release acceptance or human UAT.
+- See [migration/rollback](MIGRATION_0.15.md) and [validation](review/0.15/VALIDATION.md).
+
 ## 0.14.0 — 2026-11-15
 
 Release tag: `v0.14.0`. Project upgrades are opt-in.

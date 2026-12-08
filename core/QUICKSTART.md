@@ -40,3 +40,10 @@ node ./.tdpd/bin/tdpd.js audit --layer design-requirements
 Omit `--layer` to run the complete lifecycle. A run is not started automatically during installation because selecting its scope is a product decision.
 
 The CLI tracks and validates the process. The agent performs the substantive work and maintains the evidence, decisions, scenarios, delivery records, and handoffs.
+
+## Continue safely across sessions (0.15)
+Read [KNOWLEDGE_CONTINUITY.md](KNOWLEDGE_CONTINUITY.md). Fill the existing
+ADR/handoff and scoped knowledge-review/adapter-capabilities templates. Required
+missing/stale evidence blocks dependent work. Optionally check declared structure:
+`node .tdpd/bin/check-knowledge-evidence.js <evidence.json>`.
+This does not run tests, authenticate evidence or approve UAT.

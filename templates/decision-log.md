@@ -7,3 +7,7 @@
 Statuses: proposed / accepted / superseded / revoked.
 
 The `Why` field is incomplete if it merely repeats the decision. When a decision changes, identify and update every artifact in `Breaks if changed`.
+
+For each material row also record **Revisit trigger**, **approved version/date**,
+linked observable scenarios and the rejection reason for each credible alternative.
+Preserve accepted history and identify the successor when a decision changes.

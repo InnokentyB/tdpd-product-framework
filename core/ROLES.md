@@ -37,3 +37,11 @@ Any role except UI/UX may block a gate for a concrete contract, safety, data, ar
 5. owner or decision-maker.
 
 Potential secret exposure, missing authorization, unsafe migration, billing integrity, destructive ambiguity, and relevant failing tests are hard stops. Taste alone is not.
+
+## Evidence questions for specialist review
+Use existing role lenses rather than adding mandatory agents. Each selected role
+names the requirement, an observation that could disprove it, inspected evidence,
+unchecked area and clearing condition. Documentation/operations owns knowledge
+review coordination; the decision owner approves ADR changes and rule promotion;
+the consumer owns handoff acknowledgement; the verifier inspects evidence.
+See [Knowledge Continuity](KNOWLEDGE_CONTINUITY.md).

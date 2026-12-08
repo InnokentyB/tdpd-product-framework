@@ -24,3 +24,13 @@ assert refusal/recovery AND no forbidden effects. Require candidate code gates
 and independent Spec/Standards review before human UAT. Append timestamped JRN
 actions/checks/errors during execution, preserve failed attempts and sanitize logs.
 The evidence checker validates declared structure, not safety, authority or UAT.
+
+## Knowledge continuity (0.15)
+Apply `.tdpd/core/KNOWLEDGE_CONTINUITY.md`: preserve Why/Rejected/Revisit and
+human-approved decision history; review relevant REG/ADR memory with scoped
+dispositions; verify required claim freshness and actual adapter capabilities.
+Before dependent work, require the consumer's acknowledgement of the current
+handoff revision/baseline, entry evidence and no blocking findings. Select
+specialist review questions against requirements and evidence. Instruction-file
+presence is not runtime enforcement or independent review. Do not install hooks,
+create a parallel wiki, export raw sessions or promote shared rules implicitly.

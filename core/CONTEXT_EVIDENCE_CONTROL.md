@@ -78,3 +78,12 @@ Long-context runtime optimizations are implementation choices. They must retain 
 ## Method boundary
 
 This profile improves context continuity, evidence pooling, and grounded verification. It does not prove desirability, replace source authority decisions, permit agents to resolve material conflicts silently, or replace executable scenarios and human UAT.
+
+## Knowledge continuity (0.15)
+Apply [KNOWLEDGE_CONTINUITY.md](KNOWLEDGE_CONTINUITY.md). Keep decision reasons,
+contextual rejection and revisit triggers in existing ADR/DL/DVE. Record scoped
+memory retrieval/dispositions, decision-critical source versions and review
+triggers in the existing evidence baseline and knowledge review. Confirm the
+adapter's actual activation/capability evidence and the consumer's loaded revision.
+Required stale/unverified claims block dependent work; historical or irrelevant
+claims may remain labelled without blocking unrelated work.

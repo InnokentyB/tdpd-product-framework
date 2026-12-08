@@ -30,3 +30,13 @@ Choose one primary treatment:
 - Earliest TDPD gate to revisit:
 
 Historical feedback is evidence, not automatic policy. A responsible human approves the treatment, scope, version, and retirement condition.
+
+## Retrieval and reuse
+- Project scope / rule version:
+- Human approval and date for any proposed shared rule:
+- Retrieval review / query / result / considered record IDs:
+- Disposition and linked new scenarios/tests, or not-applicable rationale:
+- Superseding decision if retired:
+
+Repeated observations alone do not authorize a global rule. Confirm applicability
+before reusing a lesson; record empty/failed searches honestly.

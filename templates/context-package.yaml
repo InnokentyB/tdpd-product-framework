@@ -48,3 +48,8 @@ activation:
 emptyRetrievalFallback: bounded_context_discovery
 owner: ""
 approvedAt: ""
+
+# 0.15: link the scoped retrieval review; record per-REG/ADR disposition there.
+knowledgeReview: null
+adapterCapabilities: null
+requiredClaimIds: []
