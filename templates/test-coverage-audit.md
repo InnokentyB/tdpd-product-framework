@@ -22,6 +22,24 @@ For CRUD record durable readback on the same ID and protected control state.
 - Legacy gaps outside the delivery boundary / backlog owner:
 - Design verdict / evidence verdict / blocked or ready:
 
+## Cancellation and background work
+
+For each applicable cancellation/revocation scenario, derive the expected behavior from the approved requirement before inspecting implementation. Stopping a UI or session is not evidence that child, queued, scheduled or background work stopped. A live process is not permission to continue.
+
+| Scenario / revision / run / attempt | Cancellation scope and root / child / operation IDs | Cancel requested / effective UTC and policy revision before / after | Expected terminal state and treatment of in-flight actions | Observed child / background / queue state | Evidence / verdict / unknowns |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+Define who may cancel, which descendants and pending deliveries are covered, when cancellation becomes effective, the bounded observation window and the allowed disposition of an already executing action (abort, finish, reconcile or compensate). Record that rule and its approval; do not invent a policy or assume rollback. Distinguish cancellation requested, cancellation acknowledged and terminal cancellation with independently observed effects. Record any inability to cancel or observe a descendant as UNKNOWN or a finding, not success.
+
+| Scenario / operation lineage | Retry / reconnect / redelivery / new-ID path | Current authorization at the effect boundary | Expected / actual post-cancel executions and durable effects | Independent readback / observation window | Verdict / evidence |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+Verify that retry, reconnect, queue redelivery, restart or a new session/operation ID cannot silently revive cancelled work. Correlate replacement IDs with the original operation and cancellation scope; record any explicitly approved new authorization separately. Recheck current authority immediately before each effect, including child/background dispatch; an earlier grant, cached result, running process or cancellation receipt is insufficient.
+
+Assert the approved post-cancellation effect boundary through actual tool executions and independent durable-state/outbox/provider readback, not only a blocked flag or unchanged final diff. Where the rule forbids further effects, the expected count is zero from the defined effective boundary. Separately account for actions committed before that boundary, in-flight completion and compensation; do not confuse acknowledgement loss with rollback. Preserve original attempts, cancellations, policy versions and later observations in the same operation lineage. Missing execution/readback evidence or an incomplete observation window remains UNKNOWN; no new run is implied by filling this template.
+
 ## Scenario-level control decisions
 
 For each applicable scenario and attempt, record the expected ALLOW or DENY from the approved requirement before inspecting the guard's decision. Name the oracle source and version, its owner, and its independence boundary. Record the observed guard decision separately from the action's actual outcome and side effects.
