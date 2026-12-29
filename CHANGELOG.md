@@ -3,6 +3,17 @@
 TDPD / Test-Driven Product Development is an original method by Innokenty Bodrov.
 Detailed historical notes are in [RELEASE_NOTES.md](RELEASE_NOTES.md).
 
+## 0.15.1 — 2026-12-29
+
+- Extend the audit template with per-scenario false allow/deny, effective check
+  mode and scope, and independently versioned policy/provider profiles.
+- Record cancellation scope, child/background work, in-flight disposition,
+  retry/reconnect/new-ID revival prevention and independently observed effects.
+- Documentation/template patch; no runtime or state-schema behavior change.
+- No fresh tests or scenario runs, per owner instruction. Static review only;
+  historical 0.15.0 test results are not validation of this patch.
+- Opt-in adoption; no project rollout, production changes or safety certification.
+
 ## 0.15.0 — 2026-12-08
 
 ### Added

@@ -1,5 +1,21 @@
 # TDPD Release Notes
 
+## 0.15.1 — 2026-12-29
+
+Audit records now distinguish expected and observed control decisions, false
+allow/deny, provider errors, actual effects, mode/scope and policy/profile versions.
+Cancellation criteria cover descendants, queued/background work, effective time,
+in-flight disposition and revival through retries/reconnects/new IDs. Missing
+evidence remains UNKNOWN. These are record requirements, not implemented controls.
+
+No runtime or schema change. Existing pinned projects stay unchanged. Adopt the
+updated template in reviewed new work; preserve old receipts and never backfill
+unobserved cancellations. Rollback by returning the template/package pin to
+v0.15.0 while preserving audit history. No database or service action is needed.
+
+Validation: manual diff/version consistency inspection and git diff --check only;
+no fresh test/build/scenario/CI runs, as instructed. See review/0.15.1/VALIDATION.md.
+
 ## 0.15.0 — 2026-12-08
 
 Decision reasons and contextual rejection/revisit conditions, acknowledged

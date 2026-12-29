@@ -1,6 +1,6 @@
 {
   "name": "tdpd-product-framework",
-  "version": "0.15.0",
+  "version": "0.15.1",
   "description": "Platform-independent Test-Driven Product Development framework and AI-tool adapters",
   "author": "Innokenty Bodrov",
   "license": "MIT",

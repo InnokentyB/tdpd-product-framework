@@ -4,7 +4,7 @@ A platform-independent product framework with four connected but independently a
 
 **Test-Driven Product Development (TDPD) is an original method by Innokenty Bodrov.** User scenarios become executable end-to-end tests before production implementation. A delivery is complete only after those tests pass and a responsible human accepts the result through UAT.
 
-**Version 0.15.0.** Use the immutable `v0.15.0` release tag.
+**Version 0.15.1.** Use the immutable `v0.15.1` release tag.
 See [Changelog](CHANGELOG.md), [Release Notes](RELEASE_NOTES.md) and
 [0.14 migration](MIGRATION_0.14.md).
 
@@ -63,7 +63,7 @@ a job exists; there is no app health endpoint or long-running stack to activate.
 Install the immutable GitHub release tag:
 
 ```bash
-npx --yes --package=github:InnokentyB/tdpd-product-framework#v0.15.0 tdpd init --adapter codex --target .
+npx --yes --package=github:InnokentyB/tdpd-product-framework#v0.15.1 tdpd init --adapter codex --target .
 ```
 
 Replace `codex` with `claude-code`, `cline`, `cursor`, `windsurf`, `github-copilot`, or `universal`. Use `--force` only for a reviewed upgrade of framework-managed files.
